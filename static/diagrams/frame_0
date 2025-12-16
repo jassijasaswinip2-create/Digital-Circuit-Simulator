@@ -1,0 +1,10 @@
+digraph "D Flip-Flop_frame_0" {
+	dpi=200 rankdir=LR size="6,4"
+	node [fontname=Arial fontsize=12 shape=circle style=filled]
+	0 [label=0 fillcolor=orange]
+	1 [label=1 fillcolor=lightgreen]
+	0 -> 0 [label="In=0" color=black penwidth=1]
+	0 -> 1 [label="In=1" color=red penwidth=2]
+	1 -> 0 [label="In=0" color=black penwidth=1]
+	1 -> 1 [label="In=1" color=black penwidth=1]
+}
